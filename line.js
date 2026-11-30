@@ -117,5 +117,5 @@ byId('quiz-file').onchange=async event=>{
     const input=document.createElement('input');input.placeholder='친구에게 낼 다음 대사';input.maxLength=120;
     const send=document.createElement('button');send.textContent='다음 대사 보내기';send.onclick=()=>sendNext(input.value);
     box.append(verdict,input,send);
-  }catch{box.textContent='방긋 한마디에서 만든 퀴즈 파일을 선택해 주세요.';}
+  }catch{box.textContent='표현연습실에서 만든 퀴즈 파일을 선택해 주세요.';}
 };
