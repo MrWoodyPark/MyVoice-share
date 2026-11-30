@@ -38,7 +38,7 @@ function render() {
 }
 el('share').addEventListener('click', async () => {
   try {
-    if (navigator.share) await navigator.share({ title: '내 목소리 분석 결과', url: location.href });
+    if (navigator.share) await navigator.share({ title: '방긋 한마디 결과', url: location.href });
     else { await navigator.clipboard.writeText(location.href); text('share-status', '링크를 복사했습니다.'); }
   } catch (error) { if (error.name !== 'AbortError') text('share-status', '공유하지 못했습니다. 브라우저 주소창의 전체 링크를 복사해 주세요.'); }
 });
